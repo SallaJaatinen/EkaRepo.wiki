@@ -12,10 +12,10 @@ Wireshark | 3.6.2 | `C:\Program Files\Wireshark\`
 Github Desktop | 2.9.11 | `C:\Users\SallaJ\AppData\Local\GitHubDesktop\`
 
 ## Pääkäyttötyökalut
-Hakemisto-, DNS- ja DHCP-palvelimen hallinta voidaan tehdä työasemasta käsin. Tämä edellyttää RSAT-sovelluksen asentamisen (Remote Server Administrator Tools). Paketti on ladattavissa tästä [Download](https://www.microsoft.com/en-us/download/details.aspx?id=45520)
+Hakemisto-, DNS- ja DHCP-palvelimen hallinta voidaan tehdä työasemasta käsin. Tämä edellyttää RSAT-sovelluksen asentamisen (Remote Server Administrator Tools). Paketti on ladattavissa [tästä](https://www.microsoft.com/en-us/download/details.aspx?id=45520)
 
 
-Asennusohje tältä sivulta [Asennusohje](https://www.microsoft.com/en-us/download/details.aspx?id=45520)
+Tästä löytyy [Asennusohje](https://www.microsoft.com/en-us/download/details.aspx?id=45520)
 
 Tarvittavat hakusanat
 * Remote -> AD-työkalut
