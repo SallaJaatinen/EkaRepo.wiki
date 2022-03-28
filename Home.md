@@ -23,6 +23,8 @@ Tarvittavat hakusanat
 * DHCP
 
 ## ohjelmat
-![ApplicationFrameHost_dSY7hXktWq](https://user-images.githubusercontent.com/101089925/160380552-f9317ce6-15b4-4825-b813-94975493b25b.png)
-![ApplicationFrameHost_UIU5PywmT2](https://user-images.githubusercontent.com/101089925/160380569-0f860620-6120-4f64-8ba6-826a164d356d.png)
+![ApplicationFrameHost_Cm8mDGeUY7](https://user-images.githubusercontent.com/101089925/160381046-a33bd908-5980-437d-92af-00dd7aea3c38.png)
+
+
+![ApplicationFrameHost_FphWXwwFqx](https://user-images.githubusercontent.com/101089925/160381091-73cb19b6-b293-405f-9c21-6807a0fbed04.png)
 
