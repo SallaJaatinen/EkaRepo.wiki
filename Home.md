@@ -16,3 +16,8 @@ Hakemisto-, DNS- ja DHCP-palvelimen hallinta voidaan tehdä työasemasta käsin.
 
 
 Asennusohje tältä sivulta [Asennusohje](https://www.microsoft.com/en-us/download/details.aspx?id=45520)
+
+Tarvittavat hakusanat
+* Remote -> AD-työkalut
+* DNS
+* DHCP
