@@ -49,6 +49,6 @@ Install-ADDSForest `
 
 ## DNS-palvelin
 AD:n asennus lisää automaattisesti DNS-roolin ja tekee tarvittavat vyöhykkeet (zone) ja auktorisoi DNS-palvelimen AD-palveluun.
-DNS forwarders-palvelimet määritellään käsin. VMWare-ympäristössä ensimmäinen Forwarder-palvelin on WMVaren DNS-palvelin '192.168.196.2'
+DNS forwarders-palvelimet määritellään käsin. VMWare-ympäristössä ensimmäinen Forwarder-palvelin on WMVaren DNS-palvelin `192.168.196.2`
 
 
