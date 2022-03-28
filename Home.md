@@ -21,3 +21,8 @@ Tarvittavat hakusanat
 * Remote -> AD-työkalut
 * DNS
 * DHCP
+
+## ohjelmat
+![ApplicationFrameHost_dSY7hXktWq](https://user-images.githubusercontent.com/101089925/160380552-f9317ce6-15b4-4825-b813-94975493b25b.png)
+![ApplicationFrameHost_UIU5PywmT2](https://user-images.githubusercontent.com/101089925/160380569-0f860620-6120-4f64-8ba6-826a164d356d.png)
+
