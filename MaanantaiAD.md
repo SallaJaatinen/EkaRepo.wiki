@@ -52,7 +52,7 @@ AD:n asennus lisää automaattisesti DNS-roolin ja tekee tarvittavat vyöhykkeet
 DNS forwarders-palvelimet määritellään käsin. VMWare-ympäristössä ensimmäinen Forwarder-palvelin on WMVaren DNS-palvelin `192.168.196.2`
 
 ## DHCP-Palvelin
-Palvelin jakaa lähiverkkoon tarvittavat IP-asetukset. Konfiguraatio on luotu IPv4 asetuksille. IPv6 asetuksia ei jaeta.
+Palvelin jakaa lähiverkkoon tarvittavat IP-asetukset. Konfiguraatio on luotu IPv4 asetuksille. IPv6 asetuksia ei jaeta. Palvelin jakaa osoittetita väliltä '192.168.192.128 - 192.168.192.250'.
 
 | Option | Name | Vendor | Value |
 |---|---|---|---|
