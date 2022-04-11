@@ -62,5 +62,11 @@ Palvelin jakaa lähiverkkoon tarvittavat IP-asetukset. Konfiguraatio on luotu IP
 006 | DNS Servers | Standard | 192.168.192.70	
 015 | DNS Domain Name | Standard | maanantai.intra
 
+Työasemat saavat asetuksensa seuraavan varustetaulukon mukaisesti:
+
+| IP address | Host |
+|---|---|
+[192.168.192.128] | WS1.maanantai.intra
+
 
 
